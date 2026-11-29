@@ -1,3 +1,5 @@
 <Solution>
-  <Project Path="MyProject/MyProject.csproj" />
+  <Project Path="MyProject/MyWay.csproj">
+    <Deploy Solution="Debug|*" />
+  </Project>
 </Solution>
