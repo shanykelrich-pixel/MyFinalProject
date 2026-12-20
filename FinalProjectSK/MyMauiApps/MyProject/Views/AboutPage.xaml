@@ -8,7 +8,7 @@
              FlowDirection="RightToLeft">
     <VerticalStackLayout>
         <Label 
-            Text="About Page"
+            Text="אפליקצייה שתעזור לך לסדר משימות ותציב לך מטרות להגיע אליהם האמצעות צ'ק ליסט"
             VerticalOptions="Center" 
             HorizontalOptions="Center" />
     </VerticalStackLayout>

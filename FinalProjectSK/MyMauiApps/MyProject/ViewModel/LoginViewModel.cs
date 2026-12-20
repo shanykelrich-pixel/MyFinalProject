@@ -1,5 +1,5 @@
-﻿using Services;
-using Models;
+﻿//using Services;
+//using Models;
 using System.Windows.Input;
 
 
@@ -7,7 +7,7 @@ namespace ViewModels
 {
     public class LoginViewModel : BaseViewModel
     {
-        private readonly IDatabaseService _databaseService;
+        //private readonly IDatabaseService _databaseService;
 
 
 
