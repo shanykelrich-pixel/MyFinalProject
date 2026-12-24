@@ -1,4 +1,4 @@
-﻿namespace MyProject
+﻿namespace MyWay
 {
     public partial class AppShell : Shell
     {

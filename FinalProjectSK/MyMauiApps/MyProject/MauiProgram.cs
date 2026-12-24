@@ -1,12 +1,14 @@
 ﻿using Microsoft.Extensions.Logging;
+using MyWay.Services;
 
-namespace MyProject
+namespace MyWay
 {
     public static class MauiProgram
     {
         public static MauiApp CreateMauiApp()
         {
             var builder = MauiApp.CreateBuilder();
+            builder.Services.AddSingleton<IDatabaseService, SQLiteDatabaseService>();
             builder
                 .UseMauiApp<App>()
                 .ConfigureFonts(fonts =>

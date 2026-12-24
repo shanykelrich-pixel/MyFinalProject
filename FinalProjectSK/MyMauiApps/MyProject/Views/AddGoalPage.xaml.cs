@@ -1,4 +1,4 @@
-namespace MyProject.Views;
+namespace MyWay.Views;
 
 public partial class AddGoalPage : ContentPage
 {

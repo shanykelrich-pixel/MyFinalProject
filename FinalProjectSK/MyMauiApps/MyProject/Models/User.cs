@@ -2,9 +2,21 @@
 using System.Collections.Generic;
 using System.Text;
 
-namespace MyProject.Models
+using SQLite;
+
+namespace MyWay.Models
 {
-    internal class User
+    public class User
     {
+        [PrimaryKey, AutoIncrement]
+        public int UserId { get; set; }
+
+        public string Username { get; set; } = string.Empty;
+
+        public string Email { get; set; } = string.Empty;
+
+        public string Password { get; set; } = string.Empty;
+
+        public string Role { get; set; } = "User";
     }
 }

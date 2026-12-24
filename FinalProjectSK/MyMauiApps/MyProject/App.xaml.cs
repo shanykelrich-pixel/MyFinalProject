@@ -1,6 +1,6 @@
 ﻿using Microsoft.Extensions.DependencyInjection;
 
-namespace MyProject
+namespace MyWay
 {
     public partial class App : Application
     {
